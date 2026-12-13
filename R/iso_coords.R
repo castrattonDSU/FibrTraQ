@@ -12,8 +12,9 @@
 #'   voxels with values >= \code{threshold} are included.
 #' @return An \code{n x 3} integer matrix with columns \code{x,y,z}.
 #' @examples
-#' # roi_coords <- iso_coords(my_roi)  # any nonzero voxels
-#' # roi_coords <- iso_coords(my_roi, threshold = 0.5)  # numeric threshold
+#' mask <- array(c(0, 0.25, 0.5, 0.75), dim = c(4, 1, 1))
+#' iso_coords(mask)
+#' iso_coords(mask, threshold = 0.5)
 #' @export
 iso_coords <- function(input_ROI, threshold = "nonzero") {
   # If coords already

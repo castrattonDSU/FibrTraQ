@@ -25,6 +25,7 @@ If a matrix/data.frame of coordinates is supplied, the first three columns are
 returned unchanged (coerced to a numeric matrix).
 }
 \examples{
-# roi_coords <- iso_coords(my_roi)  # any nonzero voxels
-# roi_coords <- iso_coords(my_roi, threshold = 0.5)  # numeric threshold
+mask <- array(c(0, 0.25, 0.5, 0.75), dim = c(4, 1, 1))
+iso_coords(mask)
+iso_coords(mask, threshold = 0.5)
 }

@@ -41,7 +41,13 @@
 #'   and \code{none} (1 if \code{tracks == 0}, else 0).
 #'
 #' @examples
-#' # cn_df <- cNode_tracks(cnodes, labels, relist)
+#' focal <- array(c(1L, 1L, 0L, 0L), dim = c(4, 1, 1))
+#' target <- array(c(0L, 0L, 0L, 1L), dim = c(4, 1, 1))
+#' track <- rbind(c(2, 1, 1), c(3, 1, 1), c(4, 1, 1))
+#' xyz <- iso_coords(focal)
+#' hit <- iso_tracks(track, xyz)
+#' grouped <- track_relister(list(hit), xyz)
+#' cNode_tracks(list(iso_coords(target)), "cortex", grouped)
 #'
 #' @seealso \code{\link{iso_coords}}, \code{\link{track_relister}},
 #'   \code{\link{rsc_summary}}

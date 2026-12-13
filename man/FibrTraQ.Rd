@@ -217,5 +217,13 @@ anatomical alignment; verify the mapping before setting flips explicitly.
 }
 }
 \examples{
-# res <- FibrTraQ(fnode, NULL, cnodes, names(cnodes), trk)
+focal <- array(c(1L, 1L, 0L, 0L), dim = c(4, 1, 1))
+target <- array(c(0L, 0L, 0L, 1L), dim = c(4, 1, 1))
+track <- rbind(c(2, 1, 1), c(3, 1, 1), c(4, 1, 1))
+counts <- FibrTraQ(
+  fNode = focal, cNode_list = list(target), cNode_labels = "cortex",
+  all_tracks = list(track), track_space = "voxel",
+  axis_flip = c(FALSE, FALSE, FALSE)
+)
+counts[, c("fNode_Coords", "tracks", "cortex")]
 }

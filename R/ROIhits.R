@@ -26,10 +26,10 @@
 #'   }
 #'
 #' @examples
-#' # Example (structure only):
-#' # roi_df <- ROIhits(fNode = fnode_array,
-#' #                   tracks = freesurferformats::read.dti.trk("subj.trk"),
-#' #                   cNode_list = list(T1 = t1_array, T2 = t2_array))
+#' focal <- array(c(1L, 1L, 0L, 0L), dim = c(4, 1, 1))
+#' target <- array(c(0L, 0L, 0L, 1L), dim = c(4, 1, 1))
+#' track <- rbind(c(2, 1, 1), c(3, 1, 1), c(4, 1, 1))
+#' ROIhits(focal, list(track), list(cortex = target))
 #'
 #' @seealso \code{\link{FibrTraQ}}, \code{\link{fibrtraq}},
 #'   \code{\link{ftq_target_hits}}, \code{freesurferformats::read.dti.trk()}

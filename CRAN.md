@@ -1,7 +1,13 @@
 # Preparing the CRAN resubmission
 
-Version **0.3.5** is a resubmission candidate. CRAN's incoming functional tests
-passed for version 0.3.4, but the Windows overall check time was 11 minutes,
+Version **0.3.6** addresses the review of 0.3.5. The title omits the acronym
+ROI and the description defines it. Six previously commented examples now
+use small synthetic inputs and run during ordinary checks. The release is
+based on the submitted 0.3.5 source. Retain the tests and scientific code
+and verify that the six examples run independently in an installed package.
+
+CRAN's incoming functional tests passed for version 0.3.4, but the Windows
+overall check time was 11 minutes,
 exceeding the ten-minute guidance. Version 0.3.5 caches the fixed output-column
 dictionary after its first use, removing repeated construction during table
 and report generation. The existing scientific tests and report-rendering
@@ -77,7 +83,7 @@ dictionary; record those tools and review the flagged terms.
 
 Download and preserve the artifacts before their 30-day retention expires:
 
-- `cran-source-<commit>`: `FibrTraQ_0.3.5.tar.gz`, `source.dcf`, build log,
+- `cran-source-<commit>`: `FibrTraQ_0.3.6.tar.gz`, `source.dcf`, build log,
   source inventory and build-session details.
 - `cran-check-<platform>-<temp-profile>-<commit>`: complete check output, test results,
   reference manual, check summary and check-session details.
@@ -95,8 +101,9 @@ source change requires a new archive and repeat checks.
 ## 3. Assemble and authorize submission
 
 After the final checks, prepare `cran-comments.md` with the actual check
-platforms, R versions, results and explanations for remaining notes. Explain
-the runtime correction and retained coverage, including any intentional CRAN/CI
+platforms, R versions, results and explanations for remaining notes. Describe
+the six executable examples and acronym clarification. Explain the earlier
+runtime correction and retained coverage, including any intentional CRAN/CI
 differences. Retain the history of the Windows path and README-link corrections.
 Review the reference manual and archive inventory. Confirm that the source
 archive matches `source.dcf`; submit that archive rather than rebuilding it

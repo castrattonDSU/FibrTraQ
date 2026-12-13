@@ -1,6 +1,15 @@
 # FibrTraQ changes
 
-## 0.3.5 (CRAN resubmission candidate; unreleased)
+## 0.3.6 (CRAN resubmission candidate)
+
+- Spell out region of interest (ROI) in the package description and simplify
+  the title.
+- Replace commented code with self-contained examples for `FibrTraQ()`,
+  `summary_connectivity()`, `track_relister()`, `cNode_tracks()`, `ROIhits()`
+  and `iso_coords()`. All six run during ordinary package checks.
+- Retain the calculations, public interface and tests from 0.3.5.
+
+## 0.3.5 (previous CRAN submission)
 
 - Cache the fixed output-column dictionary after its first use in each loaded
   package instance, removing repeated construction during table and report

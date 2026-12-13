@@ -37,11 +37,12 @@ The focal-voxel key is encoded as an underscore-delimited string "x_y_z" to
 ensure stable joins with downstream tables.
 }
 \examples{
-# Suppose iso_track_list contains results from iso_tracks(), and fNode is
-# an integer matrix of ROI voxel coordinates:
-# out <- track_relister(iso_track_list, fNode)
-# str(out[[1]])  # per-voxel groups
-# head(out[[2]]) # per-voxel summary table
+focal <- array(c(1L, 1L, 0L, 0L), dim = c(4, 1, 1))
+track <- rbind(c(2, 1, 1), c(3, 1, 1), c(4, 1, 1))
+xyz <- iso_coords(focal)
+hit <- iso_tracks(track, xyz)
+grouped <- track_relister(list(hit), xyz)
+grouped[[2]]
 
 }
 \seealso{

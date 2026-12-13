@@ -30,10 +30,9 @@ remotes::install_github(
 )
 ```
 
-Version 0.3.5 is being prepared for CRAN resubmission. The 0.3.4 incoming
-tests passed, but the Windows check exceeded CRAN's overall time guidance.
-This revision reuses fixed output-column definitions during report generation
-while retaining the existing tests and report-rendering settings.
+Version 0.3.6 is being prepared for CRAN resubmission. It clarifies the
+package description and provides six runnable examples using small synthetic
+inputs. The calculations and tests are unchanged from 0.3.5.
 FibrTraQ is not yet available through `install.packages("FibrTraQ")`; use the
 GitHub installation above until a CRAN release is announced.
 

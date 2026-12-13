@@ -1,20 +1,23 @@
 Package: FibrTraQ
 Type: Package
-Title: Voxel-Resolved Focal-ROI Target Profiling of Diffusion Tractograms
-Version: 0.3.5
+Title: Voxel-Resolved Target Profiling of Diffusion Tractograms
+Version: 0.3.6
 Authors@R: c(
     person("Chase", "Stratton", , "cstratton@desu.edu", role = c("aut", "cre")),
     person("Nicholas", "Cottam", role = "aut")
   )
 Author: Chase Stratton [aut, cre], Nicholas Cottam [aut]
-Description: Computes voxel-resolved association profiles between a focal brain
-    region and target regions from diffusion magnetic resonance imaging
-    tractography. Reads 'TrackVis' ('.trk') and 'MRtrix' ('.tck') tractograms
-    with 'NIfTI' masks and checks spatial compatibility before counting.
+Description: Uses diffusion magnetic resonance imaging tractography to
+    quantify connections between a focal region of interest (ROI) and
+    target regions. For each target, reports the percentage of voxels
+    in the focal ROI traversed by at least one qualifying streamline.
+    Reads 'TrackVis' ('.trk') and 'MRtrix' ('.tck') tractograms with
+    volumetric masks ('.nii' or '.nii.gz') and checks spatial
+    compatibility before counting.
     Supports full-streamline and endpoint-based target assignment, focal-voxel
     coverage summaries, endpoint quality control, and export of tables,
     density maps, self-contained reports, and an interactive three-dimensional
-    viewer. Counts are unweighted; interpretation requires independently
+    viewer. Counts are unweighted. Interpretation requires independently
     verified spatial alignment and biologically plausible tractography.
 License: GPL (>= 2)
 Encoding: UTF-8

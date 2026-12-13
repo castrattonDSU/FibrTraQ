@@ -1,6 +1,9 @@
 name: CRAN readiness
 
 "on":
+  push:
+    branches:
+      - cran/resubmission-0.3.6
   workflow_dispatch:
     inputs:
       reproduce_033:
